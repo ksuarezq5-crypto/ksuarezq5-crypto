@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280">
+<rect width="1200" height="280" rx="14" fill="#0f2a2e"/>
+<path d="M64 70h6v130h-6z" fill="#f2b544"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#fff">
+<text x="96" y="122" font-size="58" font-weight="700">ksuarezq5-crypto</text>
+<text x="96" y="164" font-size="27">Desarrollador web</text>
+<text x="96" y="200" font-size="22" fill="#9dbab7">Software para negocios y educación</text>
+</g>
+<path d="M900 135h236" stroke="#f2b544" stroke-width="130" stroke-dasharray="5 3 8 6 2 3 2 4 8 3 3 6 2 5"/>
+</svg>
