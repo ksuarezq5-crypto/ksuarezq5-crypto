@@ -1,23 +1,30 @@
-![ksuarezq5-crypto, desarrollador web](./banner.svg)
+![ksuarezq5-crypto, desarrollador web y de escritorio](./header.svg)
 
-## Sobre mí
+```ts
+const perfil = {
+  usuario: "ksuarezq5-crypto",
+  rol: "Desarrollador web y de escritorio",
+  enfoque: ["negocios", "educación"],
+  creando: "NexusPOS",
+};
+```
 
-Desarrollo aplicaciones web y de escritorio para resolver tareas concretas de negocios y centros educativos.
+### Proyectos
 
-## Proyectos
-
-| Proyecto | Qué es |
+| NexusPOS | ICMS |
 | :-- | :-- |
-| **NexusPOS** | Sistema de punto de venta |
-| **ICMS** | Plataforma de contenido educativo interactivo |
+| Sistema de punto de venta | Plataforma de contenido educativo interactivo |
+| `TypeScript` `React` `Electron` `Supabase` | `TypeScript` |
 
-## Tecnologías
+### Lenguajes
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=flat-square&logo=electron&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1F7A54?style=flat-square&logo=supabase&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-C9431F?style=flat-square&logo=html5&logoColor=white)
+![Repositorios por lenguaje: TypeScript 4, HTML 3, JavaScript 1, Python 1, PHP 1](./lenguajes.svg)
+
+### Herramientas
+
+![TypeScript](https://img.shields.io/badge/TypeScript-16393e?style=for-the-badge&logo=typescript&logoColor=f2b544)
+![React](https://img.shields.io/badge/React-16393e?style=for-the-badge&logo=react&logoColor=f2b544)
+![Electron](https://img.shields.io/badge/Electron-16393e?style=for-the-badge&logo=electron&logoColor=f2b544)
+![Supabase](https://img.shields.io/badge/Supabase-16393e?style=for-the-badge&logo=supabase&logoColor=f2b544)
+![Python](https://img.shields.io/badge/Python-16393e?style=for-the-badge&logo=python&logoColor=f2b544)
+![PHP](https://img.shields.io/badge/PHP-16393e?style=for-the-badge&logo=php&logoColor=f2b544)
