@@ -1,13 +1,6 @@
-![ksuarezq5-crypto, desarrollador web y de escritorio](./header.svg)
+![ksuarezq5-crypto, desarrollador web y de escritorio](./portada.svg)
 
-```ts
-const perfil = {
-  usuario: "ksuarezq5-crypto",
-  rol: "Desarrollador web y de escritorio",
-  enfoque: ["negocios", "educación"],
-  creando: "NexusPOS",
-};
-```
+![Perfil en TypeScript: enfoque en negocios y educación, creando NexusPOS](./codigo.svg)
 
 ### Proyectos
 
