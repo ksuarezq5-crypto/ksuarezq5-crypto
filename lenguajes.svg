@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240">
+<rect width="1200" height="240" rx="16" fill="#0f2a2e"/>
+<g font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="22" fill="#d5e4e2">
+<text x="64" y="66" font-size="26" fill="#fff">Lenguaje principal por repositorio</text>
+<path d="M64 100h422.8v44H64z" fill="#f2b544"/>
+<path d="M492.8 100h315.6v44H492.8z" fill="#4fa79b"/>
+<path d="M814.4 100h101.2v44H814.4z" fill="#d5e4e2"/>
+<path d="M921.6 100h101.2v44H921.6z" fill="#e07a5f"/>
+<path d="M1028.8 100h101.2v44H1028.8z" fill="#7f9fd1"/>
+<path d="M64 181h16v16h-16z" fill="#f2b544"/><text x="90" y="197">TypeScript 4</text>
+<path d="M294 181h16v16h-16z" fill="#4fa79b"/><text x="320" y="197">HTML 3</text>
+<path d="M446 181h16v16h-16z" fill="#d5e4e2"/><text x="472" y="197">JavaScript 1</text>
+<path d="M676 181h16v16h-16z" fill="#e07a5f"/><text x="702" y="197">Python 1</text>
+<path d="M854 181h16v16h-16z" fill="#7f9fd1"/><text x="880" y="197">PHP 1</text>
+</g>
+</svg>
