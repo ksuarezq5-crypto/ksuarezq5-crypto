@@ -1,4 +1,4 @@
-![ksuarezq5-crypto, desarrollador web y de escritorio](./portada.svg)
+![ksuarezq5-crypto, desarrollador web y de escritorio](./portada.svg?v=2)
 
 ![Perfil en TypeScript: enfoque en negocios y educación, creando NexusPOS](./codigo.svg)
 
