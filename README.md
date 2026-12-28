@@ -4,11 +4,10 @@
 
 ### Proyectos
 
-| NexusPOS | ICMS |
+| Proyecto | |
 | :-- | :-- |
-| Punto de venta de escritorio para que bodegas, restaurantes y peluquerías registren sus ventas en un solo sistema. | Plataforma que reúne contenido educativo interactivo en un solo lugar. |
-| `TypeScript` `React` `Electron` `Supabase` | `TypeScript` |
-| [Código del sitio web](https://github.com/ksuarezq5-crypto/nexuspos-web) | Repositorio privado |
+| **NexusPOS** | [nexuspos.netlify.app](https://nexuspos.netlify.app) |
+| **ICMS** | Plataforma que reúne contenido educativo interactivo en un solo lugar. |
 
 ### Lenguajes
 
