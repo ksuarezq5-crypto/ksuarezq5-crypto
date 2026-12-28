@@ -16,9 +16,9 @@
 
 ### Herramientas
 
-![TypeScript](https://img.shields.io/badge/TypeScript-16393e?style=for-the-badge&logo=typescript&logoColor=f2b544)
-![React](https://img.shields.io/badge/React-16393e?style=for-the-badge&logo=react&logoColor=f2b544)
-![Electron](https://img.shields.io/badge/Electron-16393e?style=for-the-badge&logo=electron&logoColor=f2b544)
-![Supabase](https://img.shields.io/badge/Supabase-16393e?style=for-the-badge&logo=supabase&logoColor=f2b544)
-![Python](https://img.shields.io/badge/Python-16393e?style=for-the-badge&logo=python&logoColor=f2b544)
-![PHP](https://img.shields.io/badge/PHP-16393e?style=for-the-badge&logo=php&logoColor=f2b544)
+![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=c9d1d9)
+![React](https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=c9d1d9)
+![Electron](https://img.shields.io/badge/Electron-21262d?style=flat-square&logo=electron&logoColor=c9d1d9)
+![Supabase](https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase&logoColor=c9d1d9)
+![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=c9d1d9)
+![PHP](https://img.shields.io/badge/PHP-21262d?style=flat-square&logo=php&logoColor=c9d1d9)
