@@ -6,8 +6,9 @@
 
 | NexusPOS | ICMS |
 | :-- | :-- |
-| Sistema de punto de venta | Plataforma de contenido educativo interactivo |
+| Punto de venta de escritorio para que bodegas, restaurantes y peluquerías registren sus ventas en un solo sistema. | Plataforma que reúne contenido educativo interactivo en un solo lugar. |
 | `TypeScript` `React` `Electron` `Supabase` | `TypeScript` |
+| [Código del sitio web](https://github.com/ksuarezq5-crypto/nexuspos-web) | Repositorio privado |
 
 ### Lenguajes
 
